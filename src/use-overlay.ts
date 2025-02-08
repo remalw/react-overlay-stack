@@ -44,3 +44,8 @@ export function useOverlay({ id: explicitId }: { id?: string } = {}) {
     },
   };
 }
+
+
+export function isTopmostOverlay(stack: { id: string }[], id: string): boolean {
+  return stack[stack.length - 1]?.id === id;
+}
